@@ -2,6 +2,7 @@
 
 A fictional detective game built with React, Express, MongoDB, and Gemini. Players create a scenario, inspect independently accessible evidence, accuse a suspect, and receive the server-calculated reveal.
 
+This is a fictional mystery game built with React and TypeScript on the frontend and Express, MongoDB, and Gemini on the backend. A player submits a scenario; the API validates it, creates a case record, and generates suspects, evidence, and a solution. The client polls while generation runs, then displays the case. The API stores the accusation and returns the reveal for that session.
 ## Start
 
 1. Install Node.js 20+ and MongoDB (local or hosted).
